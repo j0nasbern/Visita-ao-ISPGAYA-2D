@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "question": "Qual é a principal função de um gestor de projectos?",
+      "answers": [
+        "Gerir apenas os recursos humanos",
+        "Planear, executar e controlar projectos",
+        "Elaborar relatórios contabilísticos",
+        "Conduzir investigações científicas"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "O que é um cronograma em gestão de projectos?",
+      "answers": [
+        "Um relatório financeiro",
+        "Um gráfico de tarefas e prazos",
+        "Um manual de normas da empresa",
+        "Um registo de inventário"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Qual destas fases não faz parte de um projecto?",
+      "answers": [
+        "Planeamento",
+        "Execução",
+        "Comercialização de produtos alheios",
+        "Encerramento"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Um dos objectivos do gestor de projectos é:",
+      "answers": [
+        "Maximizar lucro pessoal",
+        "Garantir que o projecto seja concluído dentro do prazo com custo e qualidade planeados",
+        "Controlar a concorrência",
+        "Escrever manuais técnicos"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Qual é a principal ferramenta para acompanhar o progresso de tarefas?",
+      "answers": [
+        "Software de gestão de projectos",
+        "Calculadora financeira",
+        "Agenda de reuniões",
+        "Emails de marketing"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45f1da81ce9545d48a5440913b333000, type: 3}
+  m_Name: Classroom2_1
+  m_EditorClassIdentifier: Assembly-CSharp::Classroom
+  id: Classroom2_1
+  floor: 2
+  roomID: 1
+  backgroundImage: {fileID: -5263169751962740683, guid: e69a78bb049a1454db29f84550253381, type: 3}
+  nextLocation: {fileID: 11400000, guid: 2604fa11ab613fd4689fb6c7f187bd92, type: 2}
+  isSpecialRoom: 0
+  dialog: 
+  opensPuzzle: 0
+  puzzle: {fileID: 0}

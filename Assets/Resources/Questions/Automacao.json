@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "question": "Automação significa:",
+      "answers": [
+		"Fazer tudo manualmente",
+        "Usar tecnologia para realizar tarefas automaticamente",
+        "Ignorar processos",
+        "Contratar mais funcionários"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Qual é o objectivo da optimização de processos?",
+      "answers": [
+        "Aumentar desperdícios",
+        "Produzir sem planeamento",
+        "Analisar documentação",
+        "Tornar processos mais rápidos, baratos e eficientes"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Um exemplo de automação no dia a dia é:",
+      "answers": [
+        "Aceder a redes sociais",
+        "Programar luzes para acender automaticamente",
+        "Pintar uma parede",
+        "Fazer compras sem lista"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Sensores e robôs são usados para:",
+      "answers": [
+        "Apenas contabilidade",
+        "Turismo sem tecnologia",
+        "Gestão manual de equipas",
+        "Automação"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Um benefício da automação é:",
+      "answers": [
+        "Redução de erros e aumento de produtividade",
+        "Aumento de custos",
+        "Perda de clientes",
+        "Mais tarefas manuais"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

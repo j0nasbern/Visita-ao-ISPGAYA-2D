@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "question": "Planeamento estratégico serve para:",
+      "answers": [
+		"Organizar festas",
+        "Pintar quadros",
+        "Definir objectivos e como alcançá-los",
+        "Apenas comprar materiais"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Um objectivo estratégico deve ser:",
+      "answers": [
+        "Claro e mensurável",
+        "Vago e genérico",
+        "Apenas financeiro",
+        "Sempre secreto"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "SWOT é uma ferramenta que avalia:",
+      "answers": [
+        "Forças, fraquezas, oportunidades e ameaças",
+        "Lucros da empresa",
+        "Apenas produtos físicos",
+        "Funcionários recém-contratados"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "O planeamento estratégico é importante porque:",
+      "answers": [
+        "Gera burocracia inútil",
+        "Ajuda a empresa a preparar-se para o futuro",
+        "É feito apenas para apresentação",
+        "Serve para despedir funcionários"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Monitorizar metas significa:",
+      "answers": [
+        "Criar gráficos sem análise de dados",
+        "Ignorar resultados",
+        "Aumentar preços",
+        "Acompanhar se os objectivos estão a ser alcançados"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

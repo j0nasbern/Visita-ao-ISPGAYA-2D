@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d397b090bf39fd64a96ce71d5beaffdb, type: 3}
+  m_Name: Corridor6_0_F
+  m_EditorClassIdentifier: Assembly-CSharp::Corridor
+  id: 
+  floor: 6
+  roomID: 0
+  backgroundImage: {fileID: 573345238104520289, guid: 2f97b03c881f32a439d6bf6b2c0516b8, type: 3}
+  hotspots:
+  - hotspotName: Corridor1
+    hotspotMask: {fileID: -502374974491206508, guid: 0a425d864634b7742a1fe5a89d38a3b3, type: 3}
+    linkedLocation: {fileID: 11400000, guid: 50852ae81e5526148af534238323a7dd, type: 2}
+  - hotspotName: Stairs5
+    hotspotMask: {fileID: 3706076987518948110, guid: 05f7155d0e59b8a48ac23c04261bc210, type: 3}
+    linkedLocation: {fileID: 11400000, guid: e593c3cba07f8e94680cd52e84e38303, type: 2}

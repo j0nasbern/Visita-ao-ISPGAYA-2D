@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "question": "O que é um balanço patrimonial",
+      "answers": [
+		"Um plano de marketing",
+        "Uma ferramenta de gestão de projectos",
+        "Um gráfico de produtividade",
+        "Documento que mostra os activos, passivos e capital próprio da empresa"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Qual é a função da contabilidade?",
+      "answers": [
+        "Desenvolver software",
+        "Planear rotas de turismo",
+        "Registar e analisar informações financeiras",
+        "Projectar máquinas"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "O que significa lucro de uma empresa?",
+      "answers": [
+        "O que sobra após subtrair despesas da receita",
+        "O total de dívidas",
+        "O valor total investido pelos sócios",
+        "O valor do stock"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Receita é:",
+      "answers": [
+        "Despesa da empresa",
+        "Dinheiro que entra na empresa pela venda de produtos ou serviços",
+        "Número de funcionários",
+        "Valor do equipamento"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Um exemplo de despesa de uma empresa é:",
+      "answers": [
+        "Venda de produtos",
+        "Recebimento de clientes",
+        "Investimento de capital próprio",
+        "Salários pagos aos funcionários"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

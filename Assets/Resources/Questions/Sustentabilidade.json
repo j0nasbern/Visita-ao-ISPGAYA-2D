@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "question": "Qual é o objectivo principal da sustentabilidade?",
+      "answers": [
+		"Satisfazer as necessidades actuais sem comprometer o futuro",
+        "Reduzir custos sem considerar impactos ambientais",
+        "Produzir mais produtos",
+        "Aumentar a burocracia nas empresas"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "O que é responsabilidade social corporativa?",
+      "answers": [
+        "Conjunto de ações voluntárias que beneficiam a sociedade",
+        "Doação de dinheiro sem planeamento",
+        "Exclusivamente lucro financeiro",
+        "Campanhas de marketing"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Qual prática ajuda a promover a sustentabilidade no turismo?",
+      "answers": [
+        "Construir hotéis sem planeamento ambiental",
+        "Aumentar preços sem melhorias",
+        "Incentivar turismo responsável e preservação da natureza",
+        "Promover consumo excessivo de recursos"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Reduzir, reutilizar e reciclar são princípios de:",
+      "answers": [
+        "Contabilidade",
+        "Sustentabilidade",
+        "Engenharia mecânica",
+        "Marketing digital"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Um exemplo de empresa socialmente responsável é:",
+      "answers": [
+        "Que descarta resíduos em rios",
+        "Que ignora leis ambientais",
+        "Que aumenta produção sem planeamento",
+        "Que adopta energias renováveis e apoia a comunidade local"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

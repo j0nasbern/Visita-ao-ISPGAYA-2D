@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "question": "O que é qualidade num produto?",
+      "answers": [
+		"Ter preço baixo",
+        "Ser fabricado rapidamente",
+        "Satisfazer as necessidades e expectativas do cliente",
+        "Ser popular nas redes sociais"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Melhorar processos significa:",
+      "answers": [
+        "Aumentar o custo sem benefício",
+        "Ignorar normas",
+        "Demitir funcionários",
+        "Tornar processos mais eficientes e reduzir desperdícios"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Um exemplo de controlo de qualidade é:",
+      "answers": [
+        "Criar anúncios publicitários",
+        "Investir em marketing digital",
+        "Planear festas de empresa",
+        "Inspecionar produtos antes de enviar ao cliente"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Qual ferramenta é usada para medir a eficiência de um processo?",
+      "answers": [
+        "Pintura artística",
+        "Indicadores de desempenho",
+        "GPS",
+        "Agenda pessoal"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "A certificação ISO está relacionada com:",
+      "answers": [
+        "Produção musical",
+        "Qualidade e gestão de processos",
+        "Engenharia civil apenas",
+        "Estatísticas populacionais"
+      ],
+      "correctIndex": 1
+    }
+  ]
+}

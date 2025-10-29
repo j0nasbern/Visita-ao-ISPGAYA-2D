@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d397b090bf39fd64a96ce71d5beaffdb, type: 3}
+  m_Name: Corridor1_4_F
+  m_EditorClassIdentifier: Assembly-CSharp::Corridor
+  id: 
+  floor: 1
+  roomID: 4
+  backgroundImage: {fileID: 7412298752037359360, guid: ee6c4ea24effe8c429288028f4b3964c, type: 3}
+  hotspots:
+  - hotspotName: Corridor4
+    hotspotMask: {fileID: 7813316746080336081, guid: 0547ec07f52e04646b2d08e86cfe723c, type: 3}
+    linkedLocation: {fileID: 11400000, guid: dbd9d5e8a67144943a8372976083e799, type: 2}
+  - hotspotName: Classroom4
+    hotspotMask: {fileID: 1716668525759194286, guid: 89403de5628bde54685f566a5478af49, type: 3}
+    linkedLocation: {fileID: 11400000, guid: 3f6a101a8173edd46b847638f671eb72, type: 2}
+  - hotspotName: Classroom6
+    hotspotMask: {fileID: -3757433897842218551, guid: 180a765fab7fb3d48ae21f654b0a60ad, type: 3}
+    linkedLocation: {fileID: 11400000, guid: 323742ec200efed44bcec6e8271cbb6b, type: 2}

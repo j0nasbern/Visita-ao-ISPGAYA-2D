@@ -1,0 +1,4 @@
+repository "Visita ao ISPGAYA 2D/Visita ao ISPGAYA 2D@6872116733075@cloud"
+  path "/"
+    br "/main"
+    co "/main"

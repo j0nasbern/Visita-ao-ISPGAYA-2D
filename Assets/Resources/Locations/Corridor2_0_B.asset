@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d397b090bf39fd64a96ce71d5beaffdb, type: 3}
+  m_Name: Corridor2_0_B
+  m_EditorClassIdentifier: Assembly-CSharp::Corridor
+  id: 
+  floor: 2
+  roomID: 0
+  backgroundImage: {fileID: -6833152526998477576, guid: 1ae4ffde2adcea2458b7f07a71e0294a, type: 3}
+  hotspots:
+  - hotspotName: Corridor1
+    hotspotMask: {fileID: -4901802815503575695, guid: fb35b69d24f70034a8d00d1081a6b3e2, type: 3}
+    linkedLocation: {fileID: 11400000, guid: cbf48a919f57ca8468ef9e2004f75663, type: 2}
+  - hotspotName: Stairs1
+    hotspotMask: {fileID: 3539923004926623228, guid: 461338ad0ed830d42a93f689458652ad, type: 3}
+    linkedLocation: {fileID: 11400000, guid: ecd25e82b89c99149bc7f08a8e7568cc, type: 2}
+  - hotspotName: Stairs3
+    hotspotMask: {fileID: -7531056776880102486, guid: 14860580bae3eba489fe11f804344525, type: 3}
+    linkedLocation: {fileID: 11400000, guid: b50a9932e891637449ad6cd5bbe0af7b, type: 2}

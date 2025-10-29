@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "question": "Ética profissional é:",
+      "answers": [
+		"Conjunto de valores que orientam o comportamento no trabalho",
+        "Apenas seguir leis",
+        "Ignorar colegas",
+        "Produzir sem controlo"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Cumprir leis e normas é importante porque:",
+      "answers": [
+        "Evita problemas legais e promove confiança",
+        "Aumenta custos desnecessariamente",
+        "Só serve para burocracia",
+        "É opcional"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Qual destes é um exemplo de comportamento ético?",
+      "answers": [
+        "Enganar fornecedores",
+        "Respeitar colegas e clientes",
+        "Copiar trabalhos",
+        "Vender informações"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Um código de conduta organiza:",
+      "answers": [
+        "Preços de produtos",
+        "Layouts de aplicações",
+        "Regras e práticas de comportamento profissional",
+        "Tarefas domésticas"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "O que significa transparência no trabalho?",
+      "answers": [
+        "Esconder informações",
+        "Manipular dados",
+        "Agir de forma clara e honesta",
+        "Ignorar regras"
+      ],
+      "correctIndex": 2
+    }
+  ]
+}

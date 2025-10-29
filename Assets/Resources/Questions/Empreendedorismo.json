@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "question": "Empreendedorismo é:",
+      "answers": [
+		"A capacidade de criar e gerir novos negócios",
+        "Apenas investir na bolsa",
+        "Ser funcionário de uma empresa",
+        "Viajar a negócios"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Uma característica de um empreendedor é:",
+      "answers": [
+        "Apenas seguir ordens",
+        "Ignorar o mercado",
+        "Evitar riscos",
+        "Iniciativa e criatividade"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Qual é um exemplo de inovação?",
+      "answers": [
+        "Repetir sempre o mesmo processo",
+        "Fechar negócios antigos",
+        "Criar um produto novo ou melhorar um existente",
+        "Desistir de projectos"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Startups geralmente caracterizam-se por:",
+      "answers": [
+        "Empresas antigas e grandes",
+        "Apenas venda de produtos físicos",
+        "Evitar tecnologia",
+        "Pequenas equipas e foco em inovação"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Um plano de negócios serve para:",
+      "answers": [
+        "Pintar um quadro",
+        "Calcular impostos",
+        "Produzir vídeos",
+        "Estruturar a criação de uma empresa ou projecto"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}
